@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "github-projects": {
+      "command": "npx",
+      "args": ["-y", "@joaodotwork/plantas-github-projects-mcp@latest"]
+    }
+  }
+}
